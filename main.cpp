@@ -6,7 +6,7 @@ int main()
 //....................................................................
 //تعليم المتغيرات في السي بلس بلس 
 //متغيرات
-int age=36;
+/*int age=36;
 cout<<"your age is : "<<age<<endl;
 
 string name="abdultif syed";
@@ -23,7 +23,7 @@ cout<<"your grade is : "<<grade<<endl;
 
 bool isPassed=true;
 cout<<"you passed : "<<isPassed<<endl;
-
+*/
 //....................................................................
 //طبع كل المتغيرات في سطر واحد
 /*
